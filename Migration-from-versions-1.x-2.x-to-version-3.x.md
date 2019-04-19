@@ -1,0 +1,1 @@
+Version 3.x contains a major breaking change. All DacFx functionality have been extracted to a separate nuget and no longer available in `Cake.SqlServer` package.
